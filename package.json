@@ -8,6 +8,6 @@
   "dependencies": {
     "@wooorm/starry-night": "3.10.0",
     "hast-util-to-html": "9.0.5",
-    "parse5": "8.0.1"
+    "parse5": "8.1.1"
   }
 }
